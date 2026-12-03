@@ -2,7 +2,7 @@
 class Mothership < Formula
   desc "Command-line client for Mothership ERP"
   homepage "https://github.com/profisights/homebrew-tap"
-  version "0.1.9"
+  version "0.1.10"
 
   depends_on :macos
   on_macos do
@@ -10,13 +10,13 @@ class Mothership < Formula
   end
 
   on_arm do
-    url "https://github.com/profisights/homebrew-tap/releases/download/cli-v0.1.9/mothership-0.1.9-aarch64-apple-darwin.tar.gz"
-    sha256 "80860087e5482960227153242ebb0459714f8a6c7bee218704cb0df17e6f98dc"
+    url "https://github.com/profisights/homebrew-tap/releases/download/cli-v0.1.10/mothership-0.1.10-aarch64-apple-darwin.tar.gz"
+    sha256 "462f4708f15a6b2ffb958c44137191c3494d928b220dab83b99147e00c5bc542"
   end
 
   on_intel do
-    url "https://github.com/profisights/homebrew-tap/releases/download/cli-v0.1.9/mothership-0.1.9-x86_64-apple-darwin.tar.gz"
-    sha256 "e3cd252612f54ebb8230c890998f90a4e892d84ae447608bc438b7e5ef33b6b7"
+    url "https://github.com/profisights/homebrew-tap/releases/download/cli-v0.1.10/mothership-0.1.10-x86_64-apple-darwin.tar.gz"
+    sha256 "3f07ec547d43080c3aef80d101c7af2d32fd7c6138605430d9fd22b914d09ebd"
   end
 
   def install
