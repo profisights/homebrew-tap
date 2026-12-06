@@ -2,7 +2,7 @@
 class Cli < Formula
   desc "Command-line client for Profisights"
   homepage "https://github.com/profisights/homebrew-tap"
-  version "0.1.20"
+  version "0.1.21"
 
   depends_on :macos
   on_macos do
@@ -10,13 +10,13 @@ class Cli < Formula
   end
 
   on_arm do
-    url "https://github.com/profisights/homebrew-tap/releases/download/cli-v0.1.20/profisights-0.1.20-aarch64-apple-darwin.tar.gz"
-    sha256 "5fd6781af99f77fae0247e83474aa1358306dacfe60e01eff4c43230a086932f"
+    url "https://github.com/profisights/homebrew-tap/releases/download/cli-v0.1.21/profisights-0.1.21-aarch64-apple-darwin.tar.gz"
+    sha256 "3df138a0cc066fa65d989d377bdffd33fc4758cf0a436a6408a5cc75c32b7b06"
   end
 
   on_intel do
-    url "https://github.com/profisights/homebrew-tap/releases/download/cli-v0.1.20/profisights-0.1.20-x86_64-apple-darwin.tar.gz"
-    sha256 "b4db613ee92eca9e25e824d6d9392ae5dd0c6045c69aa2c66f46ee4930c1f191"
+    url "https://github.com/profisights/homebrew-tap/releases/download/cli-v0.1.21/profisights-0.1.21-x86_64-apple-darwin.tar.gz"
+    sha256 "6e2cbfc0d7ec60f1e387304f92dbad20d55b0c744cabfad5602d891117fb0014"
   end
 
   def install
